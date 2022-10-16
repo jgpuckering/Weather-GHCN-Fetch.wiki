@@ -1,9 +1,9 @@
 Welcome to the Weather-GHCN-Fetch wiki!
 
 Current status:
-- v0.0.005 seems to still fail trying to find ghcn_fetch.pl in the 91_ghcn_fetch.t test case
-- works fine on my system, in Windows and in WSL
-- scripts should work anyway, even if the tests fail, so install with --force until I can find and fix this issue
+- v0.0.006 uploaded
+- includes a fix for #144693: Can't open ghcn_fetch.pl
+- includes a fix for test failures on platforms without internet
 
 Previous status:
 - v0.0.005 ticket #144693: Can't open ghcn_fetch.pl
