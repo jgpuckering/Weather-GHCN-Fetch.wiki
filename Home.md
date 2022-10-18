@@ -1,6 +1,7 @@
 Welcome to the Weather-GHCN-Fetch wiki!
 
 Current status:
+- Gabor Szabo's CI config now merged into main
 - v0.0.007 uploaded to PAUSE
 - Bug fix:  Failed test '-help' at t/91_ghcn_fetch.t line 317.
 - replaced -kml <file> with -report kml and user-directed stdout
