@@ -7,6 +7,7 @@ Note that this module depends on Object::Pad 0.66, which demands perl 5.26 or hi
 * fixed Options::get_getopt_list so it handles aliases properly
 * required version 1.32 of Time::Piece so truncate is supported (and tests should all complete in perl 5.26 and above)
 * fixed the logic in get_getopt_list that unwinds Tk_opt_table
+### Test status
 * testing successful (so far) on all perl 5.26 platforms and higher
 * results for darwin 5.26.2 not available yet, but it should be ok since it was the Time::Piece problem that stopped it before
 * results for openbsd and solaris not available yet, but v0.0.008 was successful on those platforms so v0.0.009 should be ok
