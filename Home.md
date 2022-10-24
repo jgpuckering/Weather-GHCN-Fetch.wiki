@@ -18,4 +18,5 @@ Note that this module depends on Object::Pad 0.66, which demands perl 5.26 or hi
 * that problem was a call to Time::Piece->truncate, which was added in version 1.32 of Time::Piece
 * the fix is to require version 1.32 of Time::Piece
 
-More to come on the Wiki page in future.
+## Getting Started
+Once you've installed the module, have a look at the help by running `ghcn_fetch -h`.
