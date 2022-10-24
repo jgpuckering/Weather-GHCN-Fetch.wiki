@@ -1,8 +1,8 @@
-Welcome to the Weather-GHCN-Fetch wiki!
+# Welcome to the Weather-GHCN-Fetch wiki!
 
 Note that this module depends on Object::Pad 0.66, which demands perl 5.26 or higher.  Hence, it demands perl 5.26 or higher and the CPAN testing matrix will show test results for perl versions below 5.26 as NA.
 
-**Current status:**
+## Current status:
 * v0.0.009 uploaded to PAUSE
 * fixed Options::get_getopt_list so it handles aliases properly
 * required version 1.32 of Time::Piece so truncate is supported (and test should complete in perl 5.26)
@@ -12,7 +12,7 @@ Note that this module depends on Object::Pad 0.66, which demands perl 5.26 or hi
 * results for openbsd and solaris not available yet, but v0.0.008 was successful on those platforms so v0.0.009 should be ok
 
 
-**Previous status:**
+## Previous status:
 * v0.0.008 tested very clean on almost all platforms
 * one minor problem prevented tests from completing on perl versions 5.26.2 and 5.26.1
 * that problem was a call to Time::Piece->truncate, which was added in version 1.32 of Time::Piece
