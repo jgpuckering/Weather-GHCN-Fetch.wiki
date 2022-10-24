@@ -30,3 +30,5 @@ Since `ghch_fetch` pulls various files from the NOAA repository every time it is
 `  cachedir: <directory>`
 
 Make sure the directory exists.  As `ghcn_fetch` retrieves station and weather data, it will cache the data in this directory so that subsequent queries for the same data will avoid the cost of a network transfer.  This is also the file where you can define aliases, for stations that you might access frequently.  See the documentation.
+
+If you install `Tk` and `Tk::Getopt` you'll be able to use the -gui option to make it easier to enter (and save) options.
