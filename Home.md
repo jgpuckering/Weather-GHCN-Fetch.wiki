@@ -2,20 +2,20 @@ Welcome to the Weather-GHCN-Fetch wiki!
 
 Note that this module depends on Object::Pad 0.66, which demands perl 5.26 or higher.  Hence, it demands perl 5.26 or higher and the CPAN testing matrix will show test results for perl versions below 5.26 as NA.
 
-Current status:
-- v0.0.009 uploaded to PAUSE
-- fixed Options::get_getopt_list so it handles aliases properly
-- required version 1.32 of Time::Piece so truncate is supported (and test should complete in perl 5.26)
-- fixed the logic in get_getopt_list that unwinds Tk_opt_table
-- testing successful (so far) on all perl 5.26 platforms and higher
-- results for darwin 5.26.2 not available yet, but it should be ok since it was the Time::Piece problem that stopped it before
-- results for openbsd and solaris not available yet, but v0.0.008 was successful on those platforms so v0.0.009 should be ok
+**Current status:**
+* v0.0.009 uploaded to PAUSE
+* fixed Options::get_getopt_list so it handles aliases properly
+* required version 1.32 of Time::Piece so truncate is supported (and test should complete in perl 5.26)
+* fixed the logic in get_getopt_list that unwinds Tk_opt_table
+* testing successful (so far) on all perl 5.26 platforms and higher
+* results for darwin 5.26.2 not available yet, but it should be ok since it was the Time::Piece problem that stopped it before
+* results for openbsd and solaris not available yet, but v0.0.008 was successful on those platforms so v0.0.009 should be ok
 
 
-Previous status:
-- v0.0.008 tested very clean on almost all platforms
-- one minor problem prevented tests from completing on perl versions 5.26.2 and 5.26.1
-- that problem was a call to Time::Piece->truncate, which was added in version 1.32 of Time::Piece
-- the fix is to require version 1.32 of Time::Piece
+**Previous status:**
+* v0.0.008 tested very clean on almost all platforms
+* one minor problem prevented tests from completing on perl versions 5.26.2 and 5.26.1
+* that problem was a call to Time::Piece->truncate, which was added in version 1.32 of Time::Piece
+* the fix is to require version 1.32 of Time::Piece
 
 More to come on the Wiki page in future.
