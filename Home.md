@@ -20,3 +20,5 @@ Note that this module depends on Object::Pad 0.66, which demands perl 5.26 or hi
 
 ## Getting Started
 Once you've installed the module, have a look at the help by running `ghcn_fetch -h`.
+
+Also, have a look at the POD documentation in Weather\GHCN\Fetch.pm.  It has a section titled EXAMPLES that provide some good examples of how the various scripts of this module can be used.
