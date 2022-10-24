@@ -22,3 +22,10 @@ Note that this module depends on Object::Pad 0.66, which demands perl 5.26 or hi
 Once you've installed the module, have a look at the help by running `ghcn_fetch -h`.
 
 Also, have a look at the POD documentation in Weather\GHCN\Fetch.pm.  It has a section titled EXAMPLES that provide some good examples of how the various scripts of this module can be used.
+
+Since ghch_fetch pulls various files from the NOAA repository every time it is run, it is recommended you set up a caching location.  Do that by creating a `.ghcn_fetch.yaml` text file in your home directory (~ on Unix, %HOME% on Windows) with the following lines:
+
+`---`
+`cachedir: <directory>`
+
+Make sure the directory exists.  As ghcn_fetch retrieves station and weather data, it will cache the data in this directory so that subsequent queries for the same data will avoid the cost of a network transfer.  This is also the file where you can define aliases, for stations that you might access frequently.  See the documentation.
