@@ -8,9 +8,7 @@ Note that this module depends on Object::Pad 0.66, which demands perl 5.26 or hi
 * required version 1.32 of Time::Piece so truncate is supported (and tests should all complete in perl 5.26 and above)
 * fixed the logic in get_getopt_list that unwinds Tk_opt_table
 ### Test status
-* testing successful (so far) on all perl 5.26 platforms and higher
-* results for openbsd not available yet, but v0.0.008 was successful on those platforms so v0.0.009 should be ok
-
+* testing successful on all perl 5.26 platforms and higher
 
 ## Previous status:
 * v0.0.008 tested very clean on almost all platforms
