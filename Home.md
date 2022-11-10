@@ -3,18 +3,14 @@
 Note that this module depends on Object::Pad 0.66, which demands perl 5.26 or higher.  Hence, it demands perl 5.26 or higher and the CPAN testing matrix will show test results for perl versions below 5.26 as NA.
 
 ## Current status:
-* v0.0.009 uploaded to PAUSE
-* fixed Options::get_getopt_list so it handles aliases properly
-* required version 1.32 of Time::Piece so truncate is supported (and tests should all complete in perl 5.26 and above)
-* fixed the logic in get_getopt_list that unwinds Tk_opt_table
-### Test status
-* testing successful on all perl 5.26 platforms and higher
+* v0.0.010 uploaded to PAUSE
+* moved EXAMPLES POD from Fetch.pm to ghch_fetch
+* fixed: user prompt when stations found > 100 
+* fixed: broken URL in exported KML
 
 ## Previous status:
-* v0.0.008 tested very clean on almost all platforms
-* one minor problem prevented tests from completing on perl versions 5.26.2 and 5.26.1
-* that problem was a call to Time::Piece->truncate, which was added in version 1.32 of Time::Piece
-* the fix is to require version 1.32 of Time::Piece
+* v0.0.009 uploaded to PAUSE
+* tested successful on all perl 5.26 platforms and higher
 
 ## Getting Started
 Once you've installed the module, have a look at the help by running `ghcn_fetch -h`.
