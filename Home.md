@@ -6,6 +6,11 @@ Note that this module depends on Object::Pad 0.66, which demands perl 5.26 or hi
 * v0.0.011 uploaded to PAUSE
 * bug fixes and improvements:  see Changes
 * new cache maintenance utility ghcn_cachutil
+* tested passed on 122 platforms; failed on 1
+* the failure on perl 5.30.1 was in the clipboard output test
+* this may be a spurious bug, or somehow related to timing of the clipboard output
+* the next update will in include a "sleep 1" in the test to give the test a bit more time before calling Win32::Clipboard Get
+* and it will make this a soft failure, so that the build will pass even if this test fails
 
 
 ## Previous status:
