@@ -11,7 +11,7 @@ Note that this module depends on Object::Pad 0.66, which demands perl 5.26 or hi
 * this may be a spurious bug, or somehow related to timing of the clipboard output
 * the next update will in include a "sleep 1" in the test to give the test a bit more time before calling Win32::Clipboard Get
 * and it will make this a soft failure, so that the build will pass even if this test fails
-* chances are this problem won't occur in user time when actually using the script with -outclip (i.e. clipboard output)
+* there's no reason not to use the build on 5.30.1 because the chances are this problem won't even occur in user time when actually using the script with -outclip (i.e. clipboard output); and in any event, it only affects that option.
 
 ## Previous status:
 * v0.0.010 uploaded to PAUSE
